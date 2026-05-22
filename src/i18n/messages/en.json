@@ -1,0 +1,424 @@
+{
+  "common": {
+    "title": "Medical",
+    "description": "Providing trusted, patient-centered healthcare with compassion and excellence.",
+    "contactUs": "Contact Us",
+    "whatsappMessage": "Hello, I would like to inquire about your services."
+  },
+  "hero": {
+    "cta": {
+      "primary": "Book now",
+      "secondary": "services"
+    }
+  },
+  "faq": {
+    "title": "FAQ",
+    "subtitle": "Everything you need to know about our service",
+    "hero": {
+      "badge": "Help Center",
+      "title": "Frequently Asked Questions",
+      "subtitle": "Everything you need to know about our service"
+    },
+    "list": {
+      "searchPlaceholder": "Search questions…",
+      "clearSearch": "Clear search",
+      "resultsCount": "{count} question found",
+      "resultsCountPlural": "{count} questions found",
+      "allCategories": "All",
+      "empty": {
+        "message": "No questions match your search. Try different keywords or clear the filters.",
+        "reset": "Reset filters"
+      }
+    },
+    "contact": {
+      "title": "Still have questions?",
+      "subtitle": "Can't find the answer you're looking for? Our support team is happy to help.",
+      "button": "Contact Us"
+    },
+    "categories": {
+      "General": "General",
+      "Appointments": "Appointments",
+      "Medications": "Medications",
+      "Emergency": "Emergency"
+    },
+    "items": {
+      "1": {
+        "question": "What services does your medical center provide?",
+        "answer": "We offer a comprehensive range of services including primary care, specialist consultations, diagnostic imaging, laboratory testing, preventive care, chronic disease management, and minor surgical procedures. Our multidisciplinary team ensures you receive coordinated, patient-centered care under one roof."
+      },
+      "2": {
+        "question": "What are your clinic's working hours?",
+        "answer": "Our clinic is open Saturday through Thursday from 8:00 AM to 9:00 PM, and Friday from 10:00 AM to 6:00 PM. Emergency services are available 24/7. Holiday hours may vary — please check our website or call reception for updates."
+      },
+      "3": {
+        "question": "Do I need a referral to see a specialist?",
+        "answer": "For most specialist consultations, a referral from your primary care physician is recommended but not always required. Some specialties such as dermatology and ophthalmology accept direct bookings. Contact our reception team and they will guide you to the right pathway."
+      },
+      "4": {
+        "question": "Is the clinic accessible for patients with disabilities?",
+        "answer": "Yes. Our facility is fully wheelchair accessible with dedicated parking spaces, ramps, wide corridors, accessible restrooms, and elevators. We also offer sign-language interpretation services upon prior request. Please inform us of any specific needs when booking your appointment."
+      },
+      "5": {
+        "question": "How can I book an appointment?",
+        "answer": "You can book an appointment through our online patient portal, by calling our reception at the number listed on the Contact page, or by visiting the clinic in person. Online booking is available 24/7 and you will receive an instant confirmation via email or SMS."
+      },
+      "6": {
+        "question": "How early should I arrive before my appointment?",
+        "answer": "We recommend arriving at least 15 minutes before your scheduled appointment, especially for first visits. This allows time for registration, insurance verification, and completing any required intake forms without feeling rushed."
+      },
+      "7": {
+        "question": "What is your cancellation and rescheduling policy?",
+        "answer": "We kindly ask that you cancel or reschedule at least 24 hours in advance so we can offer the slot to another patient. Cancellations made less than 24 hours before the appointment may incur a late-cancellation fee. You can manage your appointments through the patient portal or by calling reception."
+      },
+      "8": {
+        "question": "Do you offer telemedicine or virtual consultations?",
+        "answer": "Yes. We offer secure video consultations for follow-up visits, prescription renewals, and non-emergency concerns. Virtual appointments are available on the same days as in-person visits. You will need a stable internet connection and a device with a camera and microphone."
+      },
+      "9": {
+        "question": "What should I do if I miss a dose of my medication?",
+        "answer": "If you miss a dose, take it as soon as you remember — unless it is almost time for your next scheduled dose. In that case, skip the missed dose and continue your regular schedule. Never double up doses. If you are unsure, contact your pharmacist or physician for guidance specific to your medication."
+      },
+      "10": {
+        "question": "Can I bring my own medications from home to the clinic?",
+        "answer": "Yes. We encourage patients to bring all current medications, including over-the-counter drugs and supplements, to every visit. This helps our physicians perform an accurate medication review, avoid harmful drug interactions, and update your records."
+      },
+      "11": {
+        "question": "Are generic medications available and are they safe?",
+        "answer": "Generic medications contain the same active ingredients, dosage, and strength as their brand-name counterparts and are approved by regulatory authorities for safety and efficacy. They are typically more affordable. Your doctor or pharmacist can advise whether a generic alternative is appropriate for your treatment."
+      },
+      "12": {
+        "question": "What should I do in a medical emergency?",
+        "answer": "Call emergency services (911 or your local emergency number) immediately for life-threatening situations such as chest pain, difficulty breathing, stroke symptoms, severe bleeding, or loss of consciousness. Do not drive yourself to the hospital. Our emergency department is available 24/7 for critical cases."
+      },
+      "13": {
+        "question": "What are the warning signs of a stroke?",
+        "answer": "Remember the acronym FAST: Face drooping, Arm weakness, Speech difficulty, Time to call emergency services. Other signs include sudden severe headache, vision problems, and loss of balance. Stroke is a medical emergency — every minute counts. Call emergency services immediately."
+      },
+      "14": {
+        "question": "When should I go to the ER versus an urgent care clinic?",
+        "answer": "Visit the ER for life-threatening emergencies: chest pain, difficulty breathing, severe allergic reactions, major injuries, or altered consciousness. Urgent care is appropriate for non-life-threatening issues that cannot wait for a regular appointment, such as minor fractures, infections, or high fever. When in doubt, call us and we will advise you."
+      }
+    }
+  },
+  "testimonials": {
+    "section-badge": "Patient Stories",
+    "title": "Your feedback matters to us",
+    "text": "Share your experience with MedTrust",
+    "description": "At MedTrust, we believe your feedback is the cornerstone of improving the quality of our healthcare services. Share your story and help us serve you better.",
+    "text-title-first": "Complete confidentiality",
+    "description-title-first": "We respect your privacy and handle your feedback with the highest level of professionalism.",
+    "text-title-second": "Continuous improvement",
+    "description-title-second": "Every comment we receive is reviewed by our quality team.",
+    "form-title": "Leave a Review",
+    "form-first-field": "Name",
+    "form-second-field": "Rate the Service",
+    "submit-button": "Add Review",
+    "submitting": "Submitting...",
+    "form-third-field": "Your Feedback",
+    "name-placeholder": "Enter your name",
+    "review": "feedback",
+    "review-placeholder": "Enter your detailed feedback",
+    "page-title": "Real Experiences",
+    "page-subtitle": "Our Patients' Trust Is Our Priority",
+    "page-description": "We are proud to provide outstanding healthcare that leaves a positive impact on our patients' lives. Here's what those who trusted MedTrust have to say.",
+    "page-form-title": "Share Your Experience",
+    "page-form-subtitle": "Your feedback helps us improve our services to deliver the best possible care",
+    "form-button": "Write a Review",
+    "testimonial-empty": " No testimonials yet.",
+    "testimonial-sucess": "Your feedback has been submitted successfully.",
+    "testimonial-error": "Failed to submit your feedback. Please try again.",
+    "validation": {
+      "username-required": "Name is required",
+      "username-min-required": "Name must be at least 3 characters",
+      "username-regex-required": "Name must contain only letters and spaces",
+      "rating-required": "Rating is required",
+      "message-required": "Feedback message is required"
+    }
+  },
+  "auth": {
+    "user": {
+      "name": "name",
+      "welcome": "welcome",
+      "guest": "Guest",
+      "profile": {
+        "PATIENT": "Patient",
+        "ADMIN": "Admin",
+        "DOCTOR": "Doctor",
+        "RECEPTIONIST": "Receptionist"
+      }
+    },
+    "login": {
+      "title": "Login",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Login",
+      "google": "Continue with Google",
+      "noAccount": "Don't have an account?",
+      "forget-password": "Forgot your password?",
+      "signup": "Sign up",
+      "placeholders": {
+        "email": "Enter your email",
+        "password": "Enter your password"
+      },
+      "or": "or",
+      "status": {
+        "loading": "Loading..."
+      },
+      "errors": {
+        "email_error": "Please enter a valid email address",
+        "password_error": "Password must be at least 6 characters",
+        "invalid_credentials": "Email or password is incorrect",
+        "email_not_confirmed": "Please confirm your email address first",
+        "network_error": "Network error, please check your connection",
+        "generic_login_error": "Failed to login, please try again later",
+        "generic_logout_error": "Failed to logout, please try again"
+      },
+      "success": {
+        "logged_in": "Logged in successfully! Welcome back.",
+        "logged_out": "Logged out successfully."
+      }
+    },
+    "register": {
+      "title": "Create Account",
+      "fullName": "Full Name",
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "phone": "Phone Number",
+      "submit": "Create Account",
+      "haveAccount": "Already have an account?",
+      "login": "Login",
+      "loading": "Loading",
+      "placeholders": {
+        "fullName": "Enter your full name",
+        "email": "Enter your email",
+        "password": "Enter your password",
+        "confirmPassword": "Re-enter your password",
+        "phone": "Enter your phone number"
+      },
+      "errors": {
+        "email_error": "Please enter a valid email address",
+        "password_error": "Password must be at least 9 characters",
+        "confirmPassword_error": "Passwords do not match",
+        "fullName_error": "Full name is required",
+        "phone_error": "Phone number is invalid",
+        "email_taken": "This email is already registered in our system",
+        "network_error": "Network error occurred, please check your connection and try again",
+        "generic_register_error": "Failed to create account, please try again later"
+      },
+      "success": {
+        "account_created": "Account created successfully! Redirecting to login page..."
+      }
+    },
+    "forget-password": {
+      "forgot-password": "forgot password?",
+      "forget-text": "worry not, we’ll send you instructions to help you reset it.",
+      "form": {
+        "email": {
+          "label": "Email",
+          "placeholder": "user@example.com"
+        },
+        "submit": {
+          "continue": "Continue",
+          "no-account": "Don’t have an account yet?  <span> Create one now! </span>",
+          "loading": "Loading..."
+        },
+        "schema": {
+          "email-required": "email is required",
+          "email-invalid": "Invalid email"
+        }
+      },
+      "forget-message": " token sent to your email",
+      "forget-error": "An error occurred while sending the OTP code."
+    },
+    "verifyPassword": {
+      "title": "Enter the OTP Code",
+      "description": "We have sent a 6-digit code to",
+      "edit": "Edit",
+      "resendOtp": "Send a new code",
+      "submit": "Verify OTP",
+      "Contact": "Need help? <span>Contact us</span>",
+      "loading": "Verifying...",
+      "new-otp-sent": "a new OTP have been sent to your email.",
+      "otp-sent": " OTP have been sent to your email.",
+      "otp-schema": "OTP must be 6 digits code",
+      "request-another-code": "You can request another code in",
+      "successfully-reset-toast": "Your Password has been successfully reset.",
+      "otp-notsend": "  Didn’t receive the code?",
+      "otp-resend": " Resend",
+      "empty": "your OTP is required"
+    },
+    "reset-password": {
+      "token": "token",
+      "placeholder-token": "enter your token",
+      "create-new-password": "create a new password",
+      "reset-text": "Set a strong password to secure your account.",
+      "form": {
+        "password": {
+          "old-password": "Password",
+          "new-password": "Confirm Password"
+        },
+        "submit": {
+          "reset": "Reset Password",
+          "contact": "Need help? <span> Contact us </span>"
+        },
+        "schema": {
+          "password-required": "your password is required",
+          "password-min": "Password must be at least 8 characters long.",
+          "password-uppercase": "Password must contain at least one uppercase letter.",
+          "password-lowercase": "Password must contain at least one lowercase letter.",
+          "password-number": "Password must contain at least one number.",
+          "password-character": "Password must contain at least one special character.",
+          "confirmpassword-required": "your Confirm Password is required",
+          "password-match": "Passwords do not match"
+        }
+      },
+      "reset-message": " Your password has been successfully updated",
+      "reset-error": "Something went wrong. Please try again."
+    }
+  },
+  "about": {
+    "page-title": "About Us",
+    "page-subtitle": "Learn more about our vision, mission, and the medical team.",
+    "intro-title": "Who We Are",
+    "intro-text": "We are a leading healthcare provider dedicated to delivering premium, evidence-based medical care. Our facility is equipped with state-of-the-art technology, and our team is committed to your health and well-being from diagnosis to recovery.",
+    "team-title": "Our Medical Team",
+    "team-subtitle": "Meet the experts behind our exceptional care.",
+    "read-more": "Read Full Profile",
+    "single-doctor-title": "About the Doctor",
+    "single-doctor-subtitle": "Discover the medical expertise and qualifications ensuring your best healthcare."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Doctor",
+    "services": "Services",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "footer": {
+    "brand": {
+      "name": "Medical",
+      "tagline": "Providing trusted, patient-centered healthcare with compassion and excellence since 2010."
+    },
+    "links": {
+      "quickLinksTitle": "Quick Links",
+      "legalTitle": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookie Policy"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "phone": "+966 50 123 4567",
+      "email": "info@medical.com",
+      "address": "123 Medical Street, Riyadh, KSA",
+      "hours": "Sat – Thu: 8 AM – 9 PM"
+    },
+    "social": {
+      "followUs": "Follow us on social media"
+    },
+    "bottom": {
+      "copyright": "© {year} Medical Platform. All rights reserved."
+    }
+  },
+  "doctor": {
+    "section-badge": "Meet Your Doctor",
+    "name": "Dr. Ali Hamed",
+    "title": "Professional Medical Care",
+    "description": "Specializing in providing modern medical care with expertise and full attention to patient comfort.",
+    "section-title": "Expert Care You Can Trust",
+    "section-subtitle": "Led by a board-certified specialist committed to your recovery and wellbeing.",
+    "specialty": "Orthopedic Surgery & Sports Medicine",
+    "bio": "A board-certified orthopedic surgeon with over 15 years of experience in sports medicine and joint reconstruction. Dedicated to personalized, evidence-based care that helps patients recover faster and live better.",
+    "license": "Medical License",
+    "experience": "Years of Experience",
+    "education-title": "Education & Training",
+    "education": {
+      "0": {
+        "degree": "MD – Doctor of Medicine"
+      },
+      "1": {
+        "degree": "Fellowship in Orthopedic Surgery"
+      },
+      "2": {
+        "degree": "MSc Sports Medicine"
+      }
+    },
+    "certifications-title": "Certifications",
+    "stats": {
+      "cases": "Cases Handled",
+      "surgeries": "Surgeries Performed",
+      "branches": "Clinic Branches"
+    },
+    "cta": "Book a Consultation",
+    "page-title": "Doctor Profile",
+    "page-subtitle": "Transparency, Expertise, and Trust"
+  },
+  "booking": {
+    "title": " Book Your Appointment",
+    "details": {
+      "name": "Full Name",
+      "phone": "Phone Number",
+      "email": "Email Address",
+      "service": "Select Service",
+      "date": "Select Date",
+      "Time": "Select Time",
+      "note": "Write Your Notes"
+    },
+    "errors": {
+      "name_error": "please enter a 3 characters at least",
+      "phone_error": "please enter a valid phone number",
+      "email_error": "please enter a valid email address",
+      "service_error": "please choose 1 at least",
+      "date_error": "please enter a valid date",
+      "time_error": "please enter a valid time"
+    },
+    "placeholders": {
+      "email_placeholder": "enter your email",
+      "name_placeholder": "enter your name",
+      "service_placeholder": "Select a service..."
+    },
+    "confirm": "Confirm Booking",
+    "loading": "Loading..."
+  },
+  "services": {
+    "section-badge": "Services",
+    "section-title": "Top services we offer",
+    "section-title-start": "Top ",
+    "section-title-highlight": "services",
+    "section-title-end": " we offer",
+    "section-subtitle": "Our platform offers a wide range of top-notch services tailored to your medical needs, ensuring accessibility, convenience, and absolute quality.",
+    "page-title": "Medical Services",
+    "page-subtitle": "We are here to provide the best possible healthcare",
+    "cta": "Discover More",
+    "view-all": "View All Services",
+    "feature-1": "Latest medical devices and technologies",
+    "feature-2": "Accurate and comprehensive follow-up after treatment",
+    "items": {
+      "1": {
+        "title": "Orthopedic Surgery",
+        "description": "Advanced treatment for all bone and joint problems and sports injuries with the latest tech."
+      },
+      "2": {
+        "title": "Physical Therapy",
+        "description": "Specialized rehabilitation programs to help you regain movement and activity quickly."
+      },
+      "3": {
+        "title": "Sports Medicine",
+        "description": "Comprehensive care for athletes including injury prevention and performance enhancement."
+      },
+      "4": {
+        "title": "Joint Replacement",
+        "description": "High-precision joint replacement surgeries to ensure restoration of quality of life."
+      },
+      "5": {
+        "title": "Spine Care",
+        "description": "Advanced non-surgical and surgical solutions for back and neck pain and spine issues."
+      },
+      "6": {
+        "title": "Check-ups",
+        "description": "Comprehensive screening programs for early detection of diseases and overall health."
+      }
+    }
+  }
+}
