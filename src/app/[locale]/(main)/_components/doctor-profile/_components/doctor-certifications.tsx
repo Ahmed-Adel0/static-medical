@@ -27,15 +27,15 @@ export default function DoctorCertifications({
           <button
             key={index}
             onClick={() => setActiveIndex(activeIndex === index ? null : index)}
-            className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-xl overflow-hidden border border-border hover:border-brand-action transition-all duration-200 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-ring/50 shadow-sm bg-surface-raised"
+            className="relative w-28 h-28 sm:w-36 sm:h-36 rounded-2xl overflow-hidden border border-border hover:border-brand-action transition-all duration-300 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-ring/50 shadow-md bg-surface-raised"
             aria-label={`Certification ${index + 1}`}
           >
             <Image
               src={src}
               alt={`Certification ${index + 1}`}
               fill
-              sizes="(max-width: 640px) 80px, 96px"
-              className="object-contain p-1"
+              sizes="(max-width: 640px) 112px, 144px"
+              className="object-contain p-2 hover:scale-110 transition-transform duration-300"
             />
           </button>
         ))}

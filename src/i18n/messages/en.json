@@ -13,11 +13,11 @@
   },
   "faq": {
     "title": "FAQ",
-    "subtitle": "Everything you need to know about our service",
+    "subtitle": "Answers about Dr. Ali Hamed's clinic and dental services",
     "hero": {
       "badge": "Help Center",
       "title": "Frequently Asked Questions",
-      "subtitle": "Everything you need to know about our service"
+      "subtitle": "Answers about Dr. Ali Hamed's clinic and dental services"
     },
     "list": {
       "searchPlaceholder": "Search questions…",
@@ -32,71 +32,71 @@
     },
     "contact": {
       "title": "Still have questions?",
-      "subtitle": "Can't find the answer you're looking for? Our support team is happy to help.",
+      "subtitle": "Can't find your answer? Contact Dr. Ali Hamed's clinic and we'll help you choose the right treatment.",
       "button": "Contact Us"
     },
     "categories": {
       "General": "General",
       "Appointments": "Appointments",
-      "Medications": "Medications",
-      "Emergency": "Emergency"
+      "Treatments": "Treatments & Services",
+      "Emergency": "Dental Emergencies"
     },
     "items": {
       "1": {
-        "question": "What services does your medical center provide?",
-        "answer": "We offer a comprehensive range of services including primary care, specialist consultations, diagnostic imaging, laboratory testing, preventive care, chronic disease management, and minor surgical procedures. Our multidisciplinary team ensures you receive coordinated, patient-centered care under one roof."
+        "question": "What services does Dr. Ali Hamed offer?",
+        "answer": "Dr. Ali Hamed provides cosmetic dentistry, dental implants, and orthodontics — including teeth whitening, smile design with veneers, gum treatment, and comprehensive check-ups. Each treatment plan is tailored after a thorough examination and diagnosis."
       },
       "2": {
-        "question": "What are your clinic's working hours?",
-        "answer": "Our clinic is open Saturday through Thursday from 8:00 AM to 9:00 PM, and Friday from 10:00 AM to 6:00 PM. Emergency services are available 24/7. Holiday hours may vary — please check our website or call reception for updates."
+        "question": "What are the clinic's working hours?",
+        "answer": "The clinic is open Saturday through Thursday from 8:00 AM to 9:00 PM, and Friday from 10:00 AM to 6:00 PM. For urgent dental concerns outside these hours, contact us via the Contact page or WhatsApp and we will guide you on the next steps."
       },
       "3": {
-        "question": "Do I need a referral to see a specialist?",
-        "answer": "For most specialist consultations, a referral from your primary care physician is recommended but not always required. Some specialties such as dermatology and ophthalmology accept direct bookings. Contact our reception team and they will guide you to the right pathway."
+        "question": "Is dental treatment painful?",
+        "answer": "We prioritize your comfort using modern local anesthesia and gentle techniques. Most procedures cause little to no discomfort during the session. If you feel anxious about treatment, let us know when booking so we can discuss suitable sedation options."
       },
       "4": {
-        "question": "Is the clinic accessible for patients with disabilities?",
-        "answer": "Yes. Our facility is fully wheelchair accessible with dedicated parking spaces, ramps, wide corridors, accessible restrooms, and elevators. We also offer sign-language interpretation services upon prior request. Please inform us of any specific needs when booking your appointment."
+        "question": "What happens during the first visit?",
+        "answer": "Your first visit starts with a full mouth, teeth, and gum examination, including digital X-rays when needed. Dr. Ali Hamed then explains the diagnosis, treatment options, estimated cost, and expected timeline — so you can choose the best plan for your smile."
       },
       "5": {
         "question": "How can I book an appointment?",
-        "answer": "You can book an appointment through our online patient portal, by calling our reception at the number listed on the Contact page, or by visiting the clinic in person. Online booking is available 24/7 and you will receive an instant confirmation via email or SMS."
+        "answer": "Book through the appointment form on the website, call one of our branches in Riyadh, Jeddah, or Dammam, or reach us on WhatsApp. Mention the service you need (whitening, implants, braces, check-up, etc.) so we can allocate the right time slot."
       },
       "6": {
         "question": "How early should I arrive before my appointment?",
-        "answer": "We recommend arriving at least 15 minutes before your scheduled appointment, especially for first visits. This allows time for registration, insurance verification, and completing any required intake forms without feeling rushed."
+        "answer": "We recommend arriving 10–15 minutes early, especially for your first visit or before procedures such as implants or orthodontics. This allows time for registration and reviewing any previous X-rays or reports."
       },
       "7": {
         "question": "What is your cancellation and rescheduling policy?",
-        "answer": "We kindly ask that you cancel or reschedule at least 24 hours in advance so we can offer the slot to another patient. Cancellations made less than 24 hours before the appointment may incur a late-cancellation fee. You can manage your appointments through the patient portal or by calling reception."
+        "answer": "Please cancel or reschedule at least 24 hours before your appointment. Late cancellations may affect availability for other patients. To change your booking, contact reception or reschedule through the website as soon as possible."
       },
       "8": {
-        "question": "Do you offer telemedicine or virtual consultations?",
-        "answer": "Yes. We offer secure video consultations for follow-up visits, prescription renewals, and non-emergency concerns. Virtual appointments are available on the same days as in-person visits. You will need a stable internet connection and a device with a camera and microphone."
+        "question": "Do you offer a free initial consultation?",
+        "answer": "Yes. You can book an initial consultation to assess your condition and discuss options such as smile design, implants, or braces. During the visit we explain the steps and approximate duration with no obligation to proceed."
       },
       "9": {
-        "question": "What should I do if I miss a dose of my medication?",
-        "answer": "If you miss a dose, take it as soon as you remember — unless it is almost time for your next scheduled dose. In that case, skip the missed dose and continue your regular schedule. Never double up doses. If you are unsure, contact your pharmacist or physician for guidance specific to your medication."
+        "question": "Is professional teeth whitening safe and how long do results last?",
+        "answer": "Professional whitening at the clinic is safe when performed under a dentist's supervision, using approved materials and modern laser techniques. Results typically last 6–18 months depending on diet and home care. We provide aftercare instructions to help maintain your shade."
       },
       "10": {
-        "question": "Can I bring my own medications from home to the clinic?",
-        "answer": "Yes. We encourage patients to bring all current medications, including over-the-counter drugs and supplements, to every visit. This helps our physicians perform an accurate medication review, avoid harmful drug interactions, and update your records."
+        "question": "Who is a good candidate for dental implants?",
+        "answer": "Ideal candidates have healthy gums and sufficient bone density at the implant site. In some cases bone grafting is needed first. Dr. Ali Hamed determines this after examination and X-rays, and explains immediate or conventional implant options."
       },
       "11": {
-        "question": "Are generic medications available and are they safe?",
-        "answer": "Generic medications contain the same active ingredients, dosage, and strength as their brand-name counterparts and are approved by regulatory authorities for safety and efficacy. They are typically more affordable. Your doctor or pharmacist can advise whether a generic alternative is appropriate for your treatment."
+        "question": "How long does orthodontic treatment take?",
+        "answer": "Duration depends on case severity and brace type (clear aligners or metal braces). Treatment usually takes 12–24 months with follow-up visits every 4–6 weeks. We set a clear timeline from the start and monitor your progress at each stage."
       },
       "12": {
-        "question": "What should I do in a medical emergency?",
-        "answer": "Call emergency services (911 or your local emergency number) immediately for life-threatening situations such as chest pain, difficulty breathing, stroke symptoms, severe bleeding, or loss of consciousness. Do not drive yourself to the hospital. Our emergency department is available 24/7 for critical cases."
+        "question": "What should I do if I break a tooth?",
+        "answer": "Save the broken piece in water or milk if possible and avoid touching the root. Rinse with lukewarm water and apply a cold compress to reduce swelling. Contact the clinic immediately, or go to the nearest dental emergency service if pain is severe or bleeding is heavy."
       },
       "13": {
-        "question": "What are the warning signs of a stroke?",
-        "answer": "Remember the acronym FAST: Face drooping, Arm weakness, Speech difficulty, Time to call emergency services. Other signs include sudden severe headache, vision problems, and loss of balance. Stroke is a medical emergency — every minute counts. Call emergency services immediately."
+        "question": "When is tooth pain considered an emergency?",
+        "answer": "Tooth pain is urgent if it is severe and persistent, or accompanied by facial swelling, fever, or difficulty swallowing or opening your mouth. Call the clinic right away. If pain occurs with breathing difficulty or rapid throat swelling, go to the nearest general emergency department."
       },
       "14": {
-        "question": "When should I go to the ER versus an urgent care clinic?",
-        "answer": "Visit the ER for life-threatening emergencies: chest pain, difficulty breathing, severe allergic reactions, major injuries, or altered consciousness. Urgent care is appropriate for non-life-threatening issues that cannot wait for a regular appointment, such as minor fractures, infections, or high fever. When in doubt, call us and we will advise you."
+        "question": "What should I do about swelling or bleeding after a dental procedure?",
+        "answer": "Mild swelling for 24–48 hours after an implant or extraction is normal. Use cold compresses for 15 minutes with breaks, and take prescribed medication as directed. If bleeding continues for more than an hour despite gauze pressure, or swelling worsens significantly, contact the clinic immediately."
       }
     }
   },
@@ -292,6 +292,7 @@
     "home": "Home",
     "about": "About Doctor",
     "services": "Services",
+    "works": "Works",
     "faq": "FAQ",
     "contact": "Contact"
   },
@@ -318,39 +319,40 @@
       "followUs": "Follow us on social media"
     },
     "bottom": {
-      "copyright": "© {year} Medical Platform. All rights reserved."
+      "copyright": "© {year} <brand>Outwin</brand>. All rights reserved."
     }
   },
   "doctor": {
     "section-badge": "Meet Your Doctor",
     "name": "Dr. Ali Hamed",
-    "title": "Professional Medical Care",
-    "description": "Specializing in providing modern medical care with expertise and full attention to patient comfort.",
-    "section-title": "Expert Care You Can Trust",
-    "section-subtitle": "Led by a board-certified specialist committed to your recovery and wellbeing.",
-    "specialty": "Orthopedic Surgery & Sports Medicine",
-    "bio": "A board-certified orthopedic surgeon with over 15 years of experience in sports medicine and joint reconstruction. Dedicated to personalized, evidence-based care that helps patients recover faster and live better.",
+    "title": "Your Smile is Our Commitment",
+    "description": "Specializing in dental and cosmetic dentistry, providing comprehensive dental care with the latest techniques and full attention to patient comfort.",
+    "section-title": "Expert Dental Care You Can Trust",
+    "section-subtitle": "Led by a board-certified specialist committed to your dental health and beautiful smile.",
+    "specialty": "Cosmetic Dentistry & Dental Implants",
+    "bio": "A board-certified dentist with over 15 years of experience in cosmetic dentistry, dental implants, and orthodontics. Holder of multiple international certifications, specializing in smile design and same-day implants. He believes that a beautiful smile starts with healthy teeth and a relationship of mutual trust with the patient.",
     "license": "Medical License",
     "experience": "Years of Experience",
     "education-title": "Education & Training",
     "education": {
       "0": {
-        "degree": "MD – Doctor of Medicine"
+        "degree": "BDS – Bachelor of Dental Surgery"
       },
       "1": {
-        "degree": "Fellowship in Orthopedic Surgery"
+        "degree": "Fellowship in Cosmetic Dentistry & Implants"
       },
       "2": {
-        "degree": "MSc Sports Medicine"
+        "degree": "MSc Orthodontics"
       }
     },
     "certifications-title": "Certifications",
     "stats": {
-      "cases": "Cases Handled",
-      "surgeries": "Surgeries Performed",
-      "branches": "Clinic Branches"
+      "cases": "Dental Cases Handled",
+      "surgeries": "Implants Placed",
+      "branches": "Clinic Branches",
+      "experience": "Years of Experience"
     },
-    "cta": "Book a Consultation",
+    "cta": "Book a Free Consultation",
     "page-title": "Doctor Profile",
     "page-subtitle": "Transparency, Expertise, and Trust"
   },
@@ -382,42 +384,110 @@
     "loading": "Loading..."
   },
   "services": {
-    "section-badge": "Services",
-    "section-title": "Top services we offer",
+    "section-badge": "Our Services",
+    "section-title": "Top Dental Services We Offer",
     "section-title-start": "Top ",
-    "section-title-highlight": "services",
-    "section-title-end": " we offer",
-    "section-subtitle": "Our platform offers a wide range of top-notch services tailored to your medical needs, ensuring accessibility, convenience, and absolute quality.",
-    "page-title": "Medical Services",
-    "page-subtitle": "We are here to provide the best possible healthcare",
+    "section-title-highlight": "Dental Services",
+    "section-title-end": " We Offer",
+    "section-subtitle": "We provide a comprehensive range of dental services using the latest technologies, ensuring a healthy, beautiful smile and a comfortable treatment experience.",
+    "page-title": "Dental Services",
+    "page-subtitle": "We are here to provide the best care for your teeth and smile",
     "cta": "Discover More",
     "view-all": "View All Services",
-    "feature-1": "Latest medical devices and technologies",
+    "feature-1": "Latest dental devices and digital technologies",
     "feature-2": "Accurate and comprehensive follow-up after treatment",
     "items": {
       "1": {
-        "title": "Orthopedic Surgery",
-        "description": "Advanced treatment for all bone and joint problems and sports injuries with the latest tech."
+        "title": "Teeth Whitening",
+        "description": "Professional teeth whitening using the latest laser techniques and safe materials to achieve a bright, radiant smile."
       },
       "2": {
-        "title": "Physical Therapy",
-        "description": "Specialized rehabilitation programs to help you regain movement and activity quickly."
+        "title": "Dental Implants",
+        "description": "Permanent dental implants using advanced technology to give you natural-looking and functional teeth for life."
       },
       "3": {
-        "title": "Sports Medicine",
-        "description": "Comprehensive care for athletes including injury prevention and performance enhancement."
+        "title": "Orthodontics",
+        "description": "Clear and traditional braces to correct misalignment and achieve a perfectly straight smile."
       },
       "4": {
-        "title": "Joint Replacement",
-        "description": "High-precision joint replacement surgeries to ensure restoration of quality of life."
+        "title": "Smile Design",
+        "description": "Complete smile makeover using porcelain veneers and crowns to give you a stunning and flawless appearance."
       },
       "5": {
-        "title": "Spine Care",
-        "description": "Advanced non-surgical and surgical solutions for back and neck pain and spine issues."
+        "title": "Gum Treatment",
+        "description": "Diagnosis and treatment of gum diseases using the latest techniques to protect your teeth from early loss."
       },
       "6": {
-        "title": "Check-ups",
-        "description": "Comprehensive screening programs for early detection of diseases and overall health."
+        "title": "Routine Dental Check-ups",
+        "description": "Comprehensive periodic check-ups for early detection of dental issues and cleaning to maintain your oral health."
+      }
+    }
+  },
+  "contactPage": {
+    "title": "Contact Our Clinic",
+    "subtitle": "Get in touch with one of our branches or send us a message directly.",
+    "formTitle": "Send us a Message",
+    "branchesTitle": "Our Branches",
+    "branch1": {
+      "name": "Riyadh Branch (Main)",
+      "address": "123 Medical Road, Riyadh, KSA",
+      "phone": "+966 11 123 4567"
+    },
+    "branch2": {
+      "name": "Jeddah Branch",
+      "address": "456 Al Hamra Street, Jeddah, KSA",
+      "phone": "+966 12 123 4567"
+    },
+    "branch3": {
+      "name": "Dammam Branch",
+      "address": "789 Gulf Road, Dammam, KSA",
+      "phone": "+966 13 123 4567"
+    },
+    "fields": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message",
+      "sending": "Sending..."
+    },
+    "success": "Your message has been sent successfully. We will get back to you soon!"
+  },
+  "worksPage": {
+    "title": "Before & After Portfolio",
+    "subtitle": "Explore real dental transformation cases from Dr. Ali Hamed's patients.",
+    "badge": "Before & After",
+    "viewBefore": "Before Treatment",
+    "viewAfter": "After Treatment",
+    "viewDetails": "View Case Details",
+    "cases": {
+      "1": {
+        "title": "Hollywood Smile Design",
+        "description": "Patient suffering from yellowing and uneven teeth. A complete smile makeover was achieved using 12 porcelain veneers in just two sessions.",
+        "condition": "Yellowing & Uneven Teeth",
+        "procedure": "Porcelain Veneers",
+        "recoveryTime": "2 Sessions"
+      },
+      "2": {
+        "title": "Same-Day Dental Implants",
+        "description": "Patient who lost 4 front teeth. 4 immediate implants were placed in a single session with temporary crowns fitted the same day.",
+        "condition": "Missing Front Teeth",
+        "procedure": "Immediate Implants & Temp Crowns",
+        "recoveryTime": "1 Session"
+      },
+      "3": {
+        "title": "Clear Aligner Orthodontics",
+        "description": "Young patient with severe dental crowding. Treated with clear aligners over 14 months to achieve a perfect, symmetrical smile.",
+        "condition": "Severe Dental Crowding",
+        "procedure": "Clear Aligners",
+        "recoveryTime": "14 Months"
+      },
+      "4": {
+        "title": "Full Mouth Rehabilitation",
+        "description": "Patient with severe acid erosion affecting all teeth. Complete full-mouth restoration with porcelain crowns to rebuild bite height and aesthetics.",
+        "condition": "Severe Erosion & Collapsed Bite",
+        "procedure": "Full Mouth Crowns",
+        "recoveryTime": "4 Sessions"
       }
     }
   }

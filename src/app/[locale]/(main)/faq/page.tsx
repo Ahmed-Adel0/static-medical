@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import type { Metadata } from 'next';
 import React from 'react';
-import FAQHero from './_components/faq-hero';
+import PageHeader from '@/components/shared/page-header';
 import FaqList from './_components/faq-list';
 import { ScrollReveal } from '@/components/shared/scroll-reveal';
 import { data } from '../../../../../public/data/data';
@@ -50,10 +50,11 @@ export async function generateMetadata(
   };
 }
 
-export default function page() {
+export default async function FAQPage() {
+  const t = await getTranslations('faq.hero');
   return (
     <main>
-      <FAQHero />
+      <PageHeader badge={t('badge')} title={t('title')} subtitle={t('subtitle')} />
       <ScrollReveal>
         <FaqList />
       </ScrollReveal>

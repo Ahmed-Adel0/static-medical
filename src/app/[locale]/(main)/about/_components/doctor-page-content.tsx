@@ -20,6 +20,7 @@ interface DoctorPageContentProps {
     cases: string;
     surgeries: string;
     branches: string;
+    experience: string;
   };
 }
 
@@ -47,6 +48,7 @@ export default function DoctorPageContent({
             casesLabel={statsLabels.cases}
             surgeriesLabel={statsLabels.surgeries}
             branchesLabel={statsLabels.branches}
+            experienceLabel={statsLabels.experience}
           />
         </div>
 

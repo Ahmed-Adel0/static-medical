@@ -24,7 +24,7 @@ export function LanguageSwitcher() {
       variant="ghost"
       size="icon"
       onClick={toggleLanguage}
-      className="text-foreground hover:text-primary transition-colors"
+      className="text-foreground hover:text-primary transition-colors rounded-full hover:bg-primary/10 shrink-0"
     >
       <Globe className="h-5 w-5" />
       <span className="sr-only">Toggle language</span>

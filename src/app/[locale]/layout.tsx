@@ -28,13 +28,27 @@ export async function generateMetadata({ }: Omit<
   const t = await getTranslations('common');
 
   return {
-    title: t('title'),
+    title: {
+      default: t('title'),
+      template: `%s | ${t('title')}`,
+    },
+    description: t('description'),
+    keywords: [t('title'), 'medical', 'clinic', 'healthcare', 'doctor', 'hospital'],
+    robots: {
+      index: true,
+      follow: true,
+    },
     alternates: {
       canonical: '/',
       languages: {
         en: '/en',
         ar: '/ar',
       },
+    },
+    openGraph: {
+      type: 'website',
+      locale: 'ar_SA',
+      siteName: t('title'),
     },
   };
 }

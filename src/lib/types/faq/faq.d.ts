@@ -6,5 +6,5 @@ declare type FAQItem = {
 declare type FAQCategory =
   | 'General'
   | 'Appointments'
-  | 'Medications'
+  | 'Treatments'
   | 'Emergency';

@@ -15,7 +15,6 @@ import { data } from '../../../../../public/data/data';
 export function MobileMenu() {
   // Translations
   const t = useTranslations('nav');
-  const tAuth = useTranslations('auth');
   const { navigation_links } = data
   // Hooks
   const pathname = usePathname();
@@ -82,18 +81,6 @@ export function MobileMenu() {
             </div>
 
             <div className='w-full px-6 flex flex-col gap-4 pb-6'>
-              {/* Auth Buttons Section */}
-              <div className="flex flex-col gap-2">
-                <Button asChild variant="outline" className="w-full justify-center rounded" onClick={() => setIsOpen(false)}>
-                  <Link href="/login">{tAuth('login.title')}</Link>
-                </Button>
-                <Button
-                  onClick={() => setIsOpen(false)}
-                  className="w-full sm:w-auto px-6 py-2 text-sm sm:text-base bg-linear-to-tl from-primary to-secondary text-white rounded font-bold shadow-2xl shadow-sidebar-primary/20 transition-colors"
-                >
-                  <Link href="/register">{tAuth('register.title')}</Link>
-                </Button>
-              </div>
 
               {/* Language Switcher & Theme Toggle Section */}
               <div className='w-full border-t border-border pt-4 flex items-center justify-between'>

@@ -33,6 +33,7 @@ export interface DoctorStats {
   cases: number;
   surgeries: number;
   branches: number;
+  experience: number;
 }
 
 // 

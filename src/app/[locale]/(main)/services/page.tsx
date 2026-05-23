@@ -1,4 +1,4 @@
-import ServicesHero from './_components/services-hero';
+import PageHeader from '@/components/shared/page-header';
 import ServicesGrid from './_components/services-grid';
 import { setRequestLocale } from 'next-intl/server';
 import { getTranslations } from 'next-intl/server';
@@ -53,10 +53,11 @@ export async function generateMetadata(
 export default async function ServicesPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations('services');
 
   return (
     <main>
-      <ServicesHero />
+      <PageHeader title={t('page-title')} subtitle={t('page-subtitle')} />
       <ScrollReveal>
         <ServicesGrid />
       </ScrollReveal>

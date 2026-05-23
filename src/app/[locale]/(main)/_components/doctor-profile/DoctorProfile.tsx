@@ -1,9 +1,9 @@
-"use client"
+'use client';
 import { Button } from '@/components/ui/button';
 import SectionHeader from '@/components/shared/section-header';
 import DoctorAvatar from './_components/doctor-avatar';
 import DoctorBio from './_components/doctor-bio';
-import DoctorStatsGrid from './_components/doctor-stats';
+
 import DoctorEducation from './_components/doctor-education';
 import DoctorCertifications from './_components/doctor-certifications';
 import { useTranslations } from 'next-intl';
@@ -11,36 +11,34 @@ import { data } from '../../../../../../public/data/data';
 import { EducationItem } from '../../../../../../public/data/data.types';
 
 export const scrollToSection = () => {
-  const el = document.getElementById("booking");
-  el?.scrollIntoView({ behavior: "smooth" });
+  const el = document.getElementById('booking');
+  el?.scrollIntoView({ behavior: 'smooth' });
 };
 
 export default function DoctorProfile() {
   const t = useTranslations('doctor');
-  const { doctor_profile, doctor_stats } = data.doctor
+  const { doctor_profile } = data.doctor;
 
   // Merge static education (institution + year) with translated degrees from i18n
-  const education: EducationItem[] = doctor_profile.education.map((item, index) => ({
-    ...item,
-    degree: t(`education.${index}.degree`),
-  }));
+  const education: EducationItem[] = doctor_profile.education.map(
+    (item, index) => ({
+      ...item,
+      degree: t(`education.${index}.degree`),
+    }),
+  );
 
   return (
-    <section
-      className="relative w-full overflow-hidden bg-gradient-to-br from-background via-surface-muted/20 to-background py-20 md:py-24"
-    >
+    <section className="from-background via-primary/5 to-background border-border/40 relative w-full border-y bg-gradient-to-tr py-20 md:py-24">
+      {/* Decorative grid pattern */}
+      <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] bg-[size:14px_24px]" />
 
       {/* Background blobs */}
-      <div className="absolute inset-0 pointer-events-none">
-        <div
-          className="absolute top-[-10%] start-[-10%] w-[40%] h-[40%] rounded-full bg-brand-action/8 blur-[100px]"
-        />
-        <div
-          className="absolute bottom-[-10%] end-[-10%] w-[40%] h-[40%] rounded-full bg-interactive-primary/15 blur-[100px]"
-        />
+      <div className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="bg-brand-action/10 absolute start-[-10%] top-[-10%] h-[50%] w-[50%] rounded-full blur-[120px]" />
+        <div className="bg-interactive-primary/20 absolute end-[-10%] bottom-[-10%] h-[50%] w-[50%] rounded-full blur-[120px]" />
       </div>
 
-      <div className="container mx-auto px-4 xl:px-20 relative z-10">
+      <div className="relative z-10 container mx-auto px-4 xl:px-20">
         {/* Section header */}
         <SectionHeader
           badge={t('section-badge')}
@@ -51,20 +49,10 @@ export default function DoctorProfile() {
         />
 
         {/* Main grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
-
-          {/* LEFT – Avatar + Stats */}
-          <div className="sticky top-3 flex flex-col items-center lg:items-start gap-8">
-            <DoctorAvatar
-              image={doctor_profile.image}
-              name={t('name')}
-            />
-            <DoctorStatsGrid
-              stats={doctor_stats}
-              casesLabel={t('stats.cases')}
-              surgeriesLabel={t('stats.surgeries')}
-              branchesLabel={t('stats.branches')}
-            />
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-16">
+          {/* LEFT – Avatar */}
+          <div className="relative lg:sticky lg:top-32 self-start flex flex-col items-center gap-8 lg:items-start">
+            <DoctorAvatar image={doctor_profile.image} name={t('name')} />
           </div>
 
           {/* RIGHT – Bio + Education + Certifications + CTA */}
@@ -92,11 +80,11 @@ export default function DoctorProfile() {
             {/* CTA Button */}
             <Button
               onClick={scrollToSection}
-              className="self-start h-auto inline-flex items-center gap-2 px-8 py-4 text-base font-bold text-brand-action-text rounded-full bg-gradient-to-r from-brand-action to-interactive-primary shadow-lg shadow-brand-action/30 hover:opacity-90 transition-all border-none animate-cta-pulse"
+              className="text-brand-action-text from-brand-action to-interactive-primary shadow-brand-action/30 animate-cta-pulse inline-flex h-auto items-center gap-2 self-start rounded-full border-none bg-gradient-to-r px-8 py-4 text-base font-bold shadow-lg transition-all hover:opacity-90"
             >
               {t('cta')}
               <svg
-                className="w-5 h-5 rtl:rotate-180"
+                className="h-5 w-5 rtl:rotate-180"
                 fill="none"
                 stroke="currentColor"
                 viewBox="0 0 24 24"
@@ -109,11 +97,8 @@ export default function DoctorProfile() {
                 />
               </svg>
             </Button>
-
           </div>
         </div>
-
-
       </div>
     </section>
   );

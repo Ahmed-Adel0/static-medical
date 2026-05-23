@@ -14,7 +14,7 @@ export default function StartFeedback() {
       initial={{ width: '80%' }}
       whileInView={{ width: '100%' }}
       transition={{ duration: 0.6, ease: "easeOut" }}
-      className="mx-auto flex h-64 flex-col items-center justify-center space-y-5 bg-primary shadow-2xl shadow-accent/30"
+      className="mx-auto flex h-64 flex-col items-center justify-center space-y-5 bg-gradient-to-r from-brand-action to-interactive-primary shadow-2xl shadow-brand-action/20"
     >
       <div className="flex items-center justify-center w-12 h-12 rounded-full bg-white/15 border border-white/20">
         <ClipboardPenLine className="size-6 text-white" />

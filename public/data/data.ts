@@ -59,8 +59,16 @@ const navigation_links: NavigationLink[] = [
         labelKey: 'services'
     },
     {
+        pathname: '/works',
+        labelKey: 'works'
+    },
+    {
         pathname: '/faq',
         labelKey: 'faq'
+    },
+    {
+        pathname: '/contact',
+        labelKey: 'contact'
     }
 ];
 
@@ -96,7 +104,7 @@ const contactItems = [
 const faq_categories: FAQCategory[] = [
     'General',
     'Appointments',
-    'Medications',
+    'Treatments',
     'Emergency',
 ];
 
@@ -111,10 +119,10 @@ const faqItem: FAQItem[] = [
     { id: 6, category: 'Appointments' },
     { id: 7, category: 'Appointments' },
     { id: 8, category: 'Appointments' },
-    // Medications
-    { id: 9, category: 'Medications' },
-    { id: 10, category: 'Medications' },
-    { id: 11, category: 'Medications' },
+    // Treatments
+    { id: 9, category: 'Treatments' },
+    { id: 10, category: 'Treatments' },
+    { id: 11, category: 'Treatments' },
     // Emergency
     { id: 12, category: 'Emergency' },
     { id: 13, category: 'Emergency' },
@@ -194,6 +202,7 @@ const doctor_stats: DoctorStats = {
     cases: 4200,
     surgeries: 1800,
     branches: 3,
+    experience: 15,
 };
 
 const social_links: SocialLink[] = [

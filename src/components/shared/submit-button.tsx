@@ -35,7 +35,7 @@ export default function SubmitButton({
       <div>
         <Button
           disabled={isPending || (!isValid && isSubmitting)}
-          className="w-full cursor-pointer rounded-xl bg-primary py-6 text-base hover:bg-[#044387]"
+          className="w-full cursor-pointer rounded-xl bg-gradient-to-r from-brand-action to-interactive-primary text-white border-none py-6 text-base hover:opacity-90 shadow-lg shadow-brand-action/20"
         >
           {isPending ? t(loading) : t(text)} <SendHorizontal />
         </Button>
