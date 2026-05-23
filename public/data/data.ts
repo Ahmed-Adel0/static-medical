@@ -82,7 +82,7 @@ const contactItems = [
     {
         icon: Phone,
         label: 'phone',
-        href: 'tel:+966501234567',
+        href: 'tel:+201001234567',
     },
     {
         icon: Mail,

@@ -12,7 +12,7 @@ export function FooterLinks() {
   const { navigation_links, footer } = data
 
   return (
-    <div className="grid grid-cols-2 gap-8">
+    <div className="grid grid-cols-2 gap-5 sm:gap-6">
       {/* Quick Links */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
@@ -20,15 +20,15 @@ export function FooterLinks() {
         viewport={{ once: true }}
         transition={{ duration: 0.5, delay: 0.1 }}
       >
-        <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-foreground">
+        <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-foreground">
           {t('quickLinksTitle')}
         </h3>
-        <ul className="space-y-2.5">
+        <ul className="space-y-1.5">
           {navigation_links.map((link) => (
             <li key={link.pathname}>
               <Link
                 href={link.pathname as '/'}
-                className="text-sm text-muted-foreground transition-colors hover:text-sidebar-primary"
+                className="text-xs text-muted-foreground transition-colors hover:text-sidebar-primary"
               >
                 {tNav(link.labelKey as 'home')}
               </Link>
@@ -44,15 +44,15 @@ export function FooterLinks() {
         viewport={{ once: true }}
         transition={{ duration: 0.5, delay: 0.2 }}
       >
-        <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-foreground">
+        <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-foreground">
           {t('legalTitle')}
         </h3>
-        <ul className="space-y-2.5">
+        <ul className="space-y-1.5">
           {footer.legalLinks.map((link) => (
             <li key={link.href}>
               <Link
                 href={link.href}
-                className="text-sm text-muted-foreground transition-colors hover:text-sidebar-primary"
+                className="text-xs text-muted-foreground transition-colors hover:text-sidebar-primary"
               >
                 {t(link.labelKey)}
               </Link>

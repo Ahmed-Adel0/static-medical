@@ -29,19 +29,19 @@ export default function Navbar() {
         </div>
 
         {/* Center: Desktop Navigation Menu */}
-        <nav className="bg-secondary/5 border-border/30 mx-8 hidden flex-1 items-center justify-center rounded-full border px-6 py-1.5 md:flex">
+        <nav className="bg-secondary/5 border-border/30 mx-8 hidden flex-1 items-center justify-center rounded-full border px-6 py-1.5 lg:flex">
           <DesktopMenu />
         </nav>
 
         {/* Right: Actions & CTA Section */}
         <div className="flex items-center gap-3">
-          <div className="bg-secondary/5 border-border/30 hidden items-center gap-3 rounded-full border p-1 md:flex">
+          <div className="bg-secondary/5 border-border/30 hidden items-center gap-3 rounded-full border p-1 lg:flex">
             <ModeToggle />
             <LanguageSwitcher />
           </div>
 
           {/* Mobile Navigation Trigger */}
-          <div className="bg-secondary/5 border-border/30 flex items-center rounded-full border p-1 md:hidden">
+          <div className="bg-secondary/5 border-border/30 flex items-center rounded-full border p-1 lg:hidden">
             <MobileMenu />
           </div>
         </div>

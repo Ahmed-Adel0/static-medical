@@ -17,17 +17,17 @@ export function FooterContact() {
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: 0.3 }}
     >
-      <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-foreground">
+      <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-foreground">
         {t('title')}
       </h3>
-      <ul className="space-y-3">
+      <ul className="space-y-2">
         {contactItems.map(({ icon: Icon, label, href }) => (
           <li key={label}>
             <Link
               href={href}
-              className="group flex items-start gap-3 text-sm text-muted-foreground transition-colors hover:text-sidebar-primary"
+              className="group flex items-start gap-2 text-xs text-muted-foreground transition-colors hover:text-sidebar-primary"
             >
-              <Icon className="mt-0.5 h-4 w-4 shrink-0 text-sidebar-primary" />
+              <Icon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-sidebar-primary" />
               <span>{t(label)}</span>
             </Link>
           </li>

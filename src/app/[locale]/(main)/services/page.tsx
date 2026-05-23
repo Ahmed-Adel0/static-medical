@@ -3,7 +3,6 @@ import ServicesGrid from './_components/services-grid';
 import { setRequestLocale } from 'next-intl/server';
 import { getTranslations } from 'next-intl/server';
 import type { Metadata } from 'next';
-import { ScrollReveal } from '@/components/shared/scroll-reveal';
 import { data } from '../../../../../public/data/data';
 
 type Props = {
@@ -58,9 +57,7 @@ export default async function ServicesPage({ params }: Props) {
   return (
     <main>
       <PageHeader title={t('page-title')} subtitle={t('page-subtitle')} />
-      <ScrollReveal>
-        <ServicesGrid />
-      </ScrollReveal>
+      <ServicesGrid />
     </main>
   );
 }

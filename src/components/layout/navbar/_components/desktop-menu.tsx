@@ -13,7 +13,7 @@ export function DesktopMenu() {
   const pathname = usePathname();
 
   return (
-    <ul className="hidden md:flex items-center gap-6">
+    <ul className="hidden lg:flex items-center gap-6">
       {navigation_links.map((link) => {
         const isActive = pathname === link.pathname;
 

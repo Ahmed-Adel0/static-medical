@@ -23,7 +23,7 @@ export function MobileMenu() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       {/* Trigger Button */}
       <Button
         onClick={() => setIsOpen(true)}
@@ -42,11 +42,15 @@ export function MobileMenu() {
             initial="hidden"
             animate="visible"
             exit="exit"
-            className="fixed inset-0 z-100 flex flex-col justify-between bg-background h-screen"
+            className="fixed inset-0 z-100 flex h-screen flex-col bg-background"
           >
             <div>
-              {/* Close Button */}
-              <div className="flex justify-end p-3">
+              {/* Top bar: language, theme, close */}
+              <div className="flex items-center justify-between border-b border-border p-3">
+                <div className="flex items-center gap-1">
+                  <LanguageSwitcher />
+                  <ModeToggle />
+                </div>
                 <Button
                   onClick={() => setIsOpen(false)}
                   className="p-2 text-foreground"
@@ -58,7 +62,7 @@ export function MobileMenu() {
               </div>
 
               {/* Links List */}
-              <ul className="flex flex-col gap-4 px-6">
+              <ul className="flex flex-col gap-4 px-6 py-6">
                 {navigation_links.map((link) => {
                   const isActive = pathname === link.pathname;
 
@@ -78,15 +82,6 @@ export function MobileMenu() {
                   );
                 })}
               </ul>
-            </div>
-
-            <div className='w-full px-6 flex flex-col gap-4 pb-6'>
-
-              {/* Language Switcher & Theme Toggle Section */}
-              <div className='w-full border-t border-border pt-4 flex items-center justify-between'>
-                <LanguageSwitcher />
-                <ModeToggle />
-              </div>
             </div>
           </motion.div>
         )}

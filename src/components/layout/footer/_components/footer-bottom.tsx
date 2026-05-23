@@ -15,7 +15,7 @@ export function FooterBottom() {
       whileInView={{ opacity: 1 }}
       viewport={{ once: true }}
       transition={{ duration: 0.5, delay: 0.3 }}
-      className="mt-6 flex flex-col items-center justify-between gap-4 border-t border-border pt-4 sm:flex-row"
+      className="mt-4 flex flex-col items-center justify-between gap-3 border-t border-border pt-3 sm:flex-row"
     >
       {/* Copyright */}
       <p className="text-xs text-muted-foreground">

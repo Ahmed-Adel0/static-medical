@@ -100,7 +100,7 @@ export default function FaqList() {
         </p>
 
         {/* FAQ accordion */}
-        <div className='max-h-170 overflow-y-auto'>
+        <div className="max-h-170 overflow-y-auto [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
           {filtered.length > 0 ? (
             <motion.div
               variants={container}

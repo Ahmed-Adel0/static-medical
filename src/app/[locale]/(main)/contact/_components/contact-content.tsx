@@ -17,27 +17,27 @@ export default function ContactContent() {
       name: t('branch1.name'),
       address: t('branch1.address'),
       phone: t('branch1.phone'),
-      email: 'riyadh@otein-medical.com',
+      email: 'mansoura@medical.com',
       mapUrl:
-        'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3624.484835691157!2d46.6713783!3d24.7135517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f03890d48939b%3A0xf2ef6a8b19688266!2sRiyadh%20Saudi%20Arabia!5e0!3m2!1sen!2s!4v1620000000000!5m2!1sen!2s',
+        'https://maps.google.com/maps?q=31.0409,31.3785&hl=ar&z=15&output=embed',
     },
     {
       key: 'branch2',
       name: t('branch2.name'),
       address: t('branch2.address'),
       phone: t('branch2.phone'),
-      email: 'jeddah@otein-medical.com',
+      email: 'damietta@medical.com',
       mapUrl:
-        'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3711.234567890123!2d39.183456!3d21.543210!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c3d0123456789%3A0x1234567890abcdef!2sJeddah%20Saudi%20Arabia!5e0!3m2!1sen!2s!4v1620000000000!5m2!1sen!2s',
+        'https://maps.google.com/maps?q=31.4175,31.8144&hl=ar&z=15&output=embed',
     },
     {
       key: 'branch3',
       name: t('branch3.name'),
       address: t('branch3.address'),
       phone: t('branch3.phone'),
-      email: 'dammam@otein-medical.com',
+      email: 'mansoura2@medical.com',
       mapUrl:
-        'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3578.901234567890!2d50.123456!3d26.432109!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e49e0123456789%3A0x1234567890abcdef!2sDammam%20Saudi%20Arabia!5e0!3m2!1sen!2s!4v1620000000000!5m2!1sen!2s',
+        'https://maps.google.com/maps?q=31.0365,31.3698&hl=ar&z=15&output=embed',
     },
   ];
 

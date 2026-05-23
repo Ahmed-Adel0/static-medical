@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import { ServiceCard } from '@/components/shared/cards/service-card';
+import { ScrollReveal } from '@/components/shared/scroll-reveal';
 import { data } from '../../../../../../public/data/data';
 
 export default async function ServicesGrid() {
@@ -30,15 +31,21 @@ export default async function ServicesGrid() {
         {/* Services Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {servicesData.map((service) => (
-            <ServiceCard
+            <ScrollReveal
               key={service.id}
-              id={service.id}
-              title={service.title}
-              description={service.description}
-              icon={service.icon.name || 'Stethoscope'}
-              index={service.index}
-              features={service.features}
-            />
+              delay={service.index * 0.1}
+              yOffset={36}
+              className="h-full"
+            >
+              <ServiceCard
+                id={service.id}
+                title={service.title}
+                description={service.description}
+                icon={service.icon.name || 'Stethoscope'}
+                index={service.index}
+                features={service.features}
+              />
+            </ScrollReveal>
           ))}
         </div>
       </div>

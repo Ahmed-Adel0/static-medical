@@ -62,16 +62,12 @@ export default async function Home() {
   return (
     <main className="flex w-full flex-col items-center">
       <Hero />
-      <ScrollReveal>
-        <DoctorStatsSection />
-      </ScrollReveal>
+      <DoctorStatsSection />
       <ScrollReveal>
         <DoctorProfile />
       </ScrollReveal>
 
-      <ScrollReveal delay={0.1}>
-        <HomeServices />
-      </ScrollReveal>
+      <HomeServices />
 
       <ScrollReveal delay={0.1}>
         <section className="bg-secondary/5 border-border/30 flex w-full justify-center border-y py-20 md:py-24">
@@ -114,7 +110,16 @@ export default async function Home() {
         className="bg-secondary/5 border-border/30 flex w-full justify-center border-t py-20 md:py-24"
       >
         <div className="w-full max-w-3xl items-start px-4">
-          <SectionHeader title={tb('title')} theme="light" className="mb-12" />
+          <SectionHeader
+            title={
+              <>
+                {tb('titleStart')}
+                <span className="text-primary">{tb('titleHighlight')}</span>
+              </>
+            }
+            theme="light"
+            className="mb-12"
+          />
           <Booking />
         </div>
       </section>
