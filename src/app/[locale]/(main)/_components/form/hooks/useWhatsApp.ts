@@ -1,6 +1,5 @@
+import { getWhatsAppHref } from '@/lib/site-contact';
 import { BookingType } from '../booking.schema';
-
-const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
 
 function useWhatsApp() {
 
@@ -27,9 +26,7 @@ ${data.note?.trim() ? data.note : "لا يوجد"}
 🚀 تم الإرسال من الموقع
     `.trim();
 
-        const encodedText = encodeURIComponent(text);
-
-        const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodedText}`;
+        const whatsappUrl = getWhatsAppHref(text);
 
         window.open(whatsappUrl, "_blank");
     };

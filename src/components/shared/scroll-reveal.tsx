@@ -34,7 +34,11 @@ export function ScrollReveal({
         delay: delay,
         ease: "easeOut",
       }}
-      className={cn("w-full", className)}
+      className={cn(
+        "w-full",
+        className?.includes("h-full") && "flex min-h-full flex-col",
+        className,
+      )}
     >
       {children}
     </motion.div>

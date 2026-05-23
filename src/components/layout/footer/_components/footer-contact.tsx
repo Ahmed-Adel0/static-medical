@@ -21,17 +21,35 @@ export function FooterContact() {
         {t('title')}
       </h3>
       <ul className="space-y-2">
-        {contactItems.map(({ icon: Icon, label, href }) => (
-          <li key={label}>
-            <Link
-              href={href}
-              className="group flex items-start gap-2 text-xs text-muted-foreground transition-colors hover:text-sidebar-primary"
-            >
-              <Icon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-sidebar-primary" />
-              <span>{t(label)}</span>
-            </Link>
-          </li>
-        ))}
+        {contactItems.map(({ icon: Icon, label, href }) => {
+          const isExternal =
+            href.startsWith('http') ||
+            href.startsWith('tel:') ||
+            href.startsWith('mailto:');
+          const className =
+            'group flex items-start gap-2 text-xs text-muted-foreground transition-colors hover:text-sidebar-primary';
+
+          return (
+            <li key={label}>
+              {isExternal ? (
+                <a
+                  href={href}
+                  target={href.startsWith('http') ? '_blank' : undefined}
+                  rel={href.startsWith('http') ? 'noopener noreferrer' : undefined}
+                  className={className}
+                >
+                  <Icon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-sidebar-primary" />
+                  <span>{t(label)}</span>
+                </a>
+              ) : (
+                <Link href={href} className={className}>
+                  <Icon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-sidebar-primary" />
+                  <span>{t(label)}</span>
+                </Link>
+              )}
+            </li>
+          );
+        })}
       </ul>
     </motion.div>
   );

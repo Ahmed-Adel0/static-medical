@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl';
 import { MapPin, Phone, Mail, Clock, Send, CheckCircle2 } from 'lucide-react';
 import { motion } from 'framer-motion';
 import SectionHeader from '@/components/shared/section-header';
+import { getWhatsAppHref } from '@/lib/site-contact';
 import Booking from '../../_components/form/Booking';
 
 export default function ContactContent() {
@@ -112,7 +113,9 @@ export default function ContactContent() {
                   Phone
                 </h4>
                 <a
-                  href={`tel:${activeBranch.phone}`}
+                  href={getWhatsAppHref(tCommon('whatsappMessage'))}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-primary text-sm transition-colors"
                 >
                   {activeBranch.phone}

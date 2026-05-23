@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaWhatsapp } from 'react-icons/fa';
 import { useTranslations } from 'next-intl';
+import { getWhatsAppHref } from '@/lib/site-contact';
 
 export function FloatingCTA() {
   const t = useTranslations('common');
@@ -26,9 +27,9 @@ export function FloatingCTA() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER; // Format without '+'
-  const message = encodeURIComponent(t('whatsappMessage') || 'Hello, I would like to inquire about your services.');
-  const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
+  const whatsappUrl = getWhatsAppHref(
+    t('whatsappMessage') || 'Hello, I would like to inquire about your services.',
+  );
 
   return (
     <AnimatePresence>

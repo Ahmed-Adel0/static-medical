@@ -38,7 +38,7 @@ export function ServiceCard({ title, description, icon, index, features, onClick
       ref={rootRef}
       onMouseMove={handleMouseMove}
       onClick={onClick}
-      className="group relative rounded-3xl p-8 transition-all duration-300 overflow-hidden flex flex-col h-full bg-card hover:bg-secondary/40 border border-border/50 hover:border-primary/20 dark:bg-card/40 dark:hover:bg-secondary/10 hover:-translate-y-1.5 shadow-xs hover:shadow-md backdrop-blur-md"
+      className="group relative flex min-h-full flex-1 flex-col h-full rounded-3xl p-8 transition-all duration-300 overflow-hidden bg-card hover:bg-secondary/40 border border-border/50 hover:border-primary/20 dark:bg-card/40 dark:hover:bg-secondary/10 hover:-translate-y-1.5 shadow-xs hover:shadow-md backdrop-blur-md"
     >
       {/* Spotlight */}
       <div
@@ -86,13 +86,13 @@ export function ServiceCard({ title, description, icon, index, features, onClick
 
   if (href) {
     return (
-      <Link href={href} className="block h-full">
+      <Link href={href} className="flex h-full min-h-full flex-col">
         {CardContent}
       </Link>
     );
   }
 
-  return CardContent;
+  return <div className="h-full min-h-full flex flex-col">{CardContent}</div>;
 }
 
 export function ServiceCardSkeleton() {

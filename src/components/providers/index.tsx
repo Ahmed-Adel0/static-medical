@@ -11,7 +11,7 @@ type Props = {
 export default async function RootLayout({ children }: Props) {
   return (
     <NextIntlClientProvider>
-      <ThemeProvider attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange>
+      <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false} disableTransitionOnChange>
         <Toaster />
         {children}
       </ThemeProvider>

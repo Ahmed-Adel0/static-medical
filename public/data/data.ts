@@ -10,6 +10,7 @@ import {
     Mail,
     Clock
 } from 'lucide-react';
+import { getWhatsAppHref } from '@/lib/site-contact';
 import { DoctorStatic, DoctorStats, NavigationLink, ReviewItem, SocialLink } from './data.types';
 
 const services = [
@@ -82,7 +83,7 @@ const contactItems = [
     {
         icon: Phone,
         label: 'phone',
-        href: 'tel:+201001234567',
+        href: getWhatsAppHref(),
     },
     {
         icon: Mail,

@@ -15,9 +15,11 @@ export default function ServicesLoading() {
       {/* Grid Skeleton */}
       <section className="relative py-24 bg-muted/50 overflow-hidden">
         <div className="container mx-auto px-4 relative z-10">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 items-stretch md:grid-cols-2 lg:grid-cols-3 gap-8">
             {Array.from({ length: 6 }).map((_, i) => (
-              <ServiceCardSkeleton key={i} />
+              <div key={i} className="h-full">
+                <ServiceCardSkeleton />
+              </div>
             ))}
           </div>
         </div>

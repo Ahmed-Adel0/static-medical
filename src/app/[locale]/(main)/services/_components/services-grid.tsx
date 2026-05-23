@@ -29,7 +29,7 @@ export default async function ServicesGrid() {
       <div className="container mx-auto px-4 relative z-10">
 
         {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 items-stretch md:grid-cols-2 lg:grid-cols-3 gap-8">
           {servicesData.map((service) => (
             <ScrollReveal
               key={service.id}
@@ -37,6 +37,7 @@ export default async function ServicesGrid() {
               yOffset={36}
               className="h-full"
             >
+              <div className="h-full min-h-0 flex-1">
               <ServiceCard
                 id={service.id}
                 title={service.title}
@@ -45,6 +46,7 @@ export default async function ServicesGrid() {
                 index={service.index}
                 features={service.features}
               />
+              </div>
             </ScrollReveal>
           ))}
         </div>

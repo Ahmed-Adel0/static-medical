@@ -310,7 +310,7 @@
     },
     "contact": {
       "title": "Contact Us",
-      "phone": "+20 100 123 4567",
+      "phone": "01029752463",
       "email": "info@medical.com",
       "address": "El-Geish Street, Mansoura, Dakahlia, Egypt",
       "hours": "Sat – Thu: 9 AM – 9 PM | Fri: 2 PM – 8 PM"
@@ -433,17 +433,17 @@
     "branch1": {
       "name": "Mansoura Branch (Main)",
       "address": "El-Geish St., in front of Mansoura University Hospital, Mansoura, Dakahlia",
-      "phone": "+20 50 222 3344"
+      "phone": "01029752463"
     },
     "branch2": {
       "name": "Damietta Branch",
       "address": "Amr Ibn El-Aas St., Downtown, Damietta",
-      "phone": "+20 57 333 4455"
+      "phone": "01029752463"
     },
     "branch3": {
       "name": "Mansoura Branch – Abd El-Salam Aref",
       "address": "Abd El-Salam Aref St., Doctors Tower, 3rd Floor, Mansoura",
-      "phone": "+20 50 111 2233"
+      "phone": "01029752463"
     },
     "fields": {
       "name": "Full Name",
