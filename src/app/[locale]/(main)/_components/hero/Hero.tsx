@@ -12,12 +12,12 @@ export default function Hero() {
     const h = useTranslations("hero");
     const { img } = data.doctor
     return (
-        <section className="relative min-h-[calc(100vh-110px)] w-full flex justify-center overflow-hidden bg-gradient-to-tl from-primary to-primary/70">
+        <section className="relative min-h-[calc(100vh-110px)] w-full flex justify-center overflow-hidden bg-gradient-to-tl from-slate-900 via-slate-800 to-slate-900">
             <HeroMainBg />
             {/* Background */}
             <div className="absolute inset-0 z-0">
-                <div className="absolute top-[-15%] left-[-15%] w-[50%] h-[50%] rounded-full bg-muted0/10 blur-[120px]" />
-                <div className="absolute bottom-[-15%] right-[-15%] w-[50%] h-[50%] rounded-full bg-primary/10 blur-[120px]" />
+                <div className="absolute top-[-15%] left-[-15%] w-[50%] h-[50%] rounded-full bg-brand-action/10 blur-[120px]" />
+                <div className="absolute bottom-[-15%] right-[-15%] w-[50%] h-[50%] rounded-full bg-interactive-primary/10 blur-[120px]" />
             </div>
 
             <div className=" mx-autosm:px-6 relative z-10 xl:px-20 px-4">

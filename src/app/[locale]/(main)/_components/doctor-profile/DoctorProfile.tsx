@@ -27,19 +27,16 @@ export default function DoctorProfile() {
 
   return (
     <section
-      // ← fixed
-      className="relative w-full overflow-hidden bg-gradient-to-br from-background via-[--surface-muted]/20 to-background py-20 md:py-24"
+      className="relative w-full overflow-hidden bg-gradient-to-br from-background via-surface-muted/20 to-background py-20 md:py-24"
     >
 
       {/* Background blobs */}
       <div className="absolute inset-0 pointer-events-none">
         <div
-          // ← fixed
-          className="absolute top-[-10%] start-[-10%] w-[40%] h-[40%] rounded-full bg-[--brand-action]/8 blur-[100px]"
+          className="absolute top-[-10%] start-[-10%] w-[40%] h-[40%] rounded-full bg-brand-action/8 blur-[100px]"
         />
         <div
-          // ← fixed
-          className="absolute bottom-[-10%] end-[-10%] w-[40%] h-[40%] rounded-full bg-[--interactive-primary]/15 blur-[100px]"
+          className="absolute bottom-[-10%] end-[-10%] w-[40%] h-[40%] rounded-full bg-interactive-primary/15 blur-[100px]"
         />
       </div>
 
@@ -95,8 +92,7 @@ export default function DoctorProfile() {
             {/* CTA Button */}
             <Button
               onClick={scrollToSection}
-              // ← fixed
-              className="self-start h-auto inline-flex items-center gap-2 px-8 py-4 text-base font-bold text-[--brand-action-text] rounded-full bg-gradient-to-r from-[--brand-action] to-[--interactive-primary] shadow-lg shadow-[--brand-action]/30 hover:opacity-90 transition-all border-none animate-cta-pulse"
+              className="self-start h-auto inline-flex items-center gap-2 px-8 py-4 text-base font-bold text-brand-action-text rounded-full bg-gradient-to-r from-brand-action to-interactive-primary shadow-lg shadow-brand-action/30 hover:opacity-90 transition-all border-none animate-cta-pulse"
             >
               {t('cta')}
               <svg

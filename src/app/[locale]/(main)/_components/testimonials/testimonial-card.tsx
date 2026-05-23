@@ -47,12 +47,7 @@ export const TestimonialCard = ({
         onMouseMove={handleMouseMove}
         onMouseEnter={onMouseEnter}
         onMouseLeave={onMouseLeave}
-        className="group relative p-3 bg-container/70 flex flex-1 flex-col rounded-xl transition-all duration-400 overflow-hidden shadow-sm hover:shadow-lg"
-        style={{
-          border: '1px solid var(--color-border)',
-          backdropFilter: 'blur(8px)',
-          WebkitBackdropFilter: 'blur(8px)',
-        }}
+        className="group relative p-3 bg-container/70 flex flex-1 flex-col rounded-xl transition-all duration-400 overflow-hidden shadow-sm hover:shadow-lg border border-border backdrop-blur-md"
       >
         {/* Spotlight */}
         <div
@@ -62,7 +57,7 @@ export const TestimonialCard = ({
 
         {/* Top gradient line on hover to match ServiceCard */}
         <div
-          className="absolute top-0 start-0 end-0 h-1 bg-gradient-to-r from-[--brand-action] to-[--interactive-primary] opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+          className="absolute top-0 start-0 end-0 h-1 bg-gradient-to-r from-brand-action to-interactive-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300"
         />
 
         <div className='flex gap-3'>
@@ -82,7 +77,7 @@ export const TestimonialCard = ({
           <div className='text-start space-y-3'>
             <div>
               {/* Name */}
-              <h3 className="font-bold text-foreground sm:text-sm relative z-10 group-hover:text-[--brand-action] transition-colors">
+              <h3 className="font-bold text-foreground sm:text-sm relative z-10 group-hover:text-brand-action transition-colors">
                 {testimonial.name}
               </h3>
 
@@ -90,7 +85,7 @@ export const TestimonialCard = ({
               <StarRating rating={testimonial.rating} />
             </div>
             {/* Message */}
-            <p className="wrap-break-words flex-1 text-start leading-relaxed font-medium whitespace-normal text-[--text-muted] min-[400px]:mb-5 sm:mb-6 lg:mb-8 relative z-10">
+            <p className="wrap-break-words flex-1 text-start leading-relaxed font-medium whitespace-normal text-text-muted min-[400px]:mb-5 sm:mb-6 lg:mb-8 relative z-10">
               {testimonial.message}
             </p>
           </div>
@@ -100,7 +95,7 @@ export const TestimonialCard = ({
 
 
         {/* Date */}
-        <p className="absolute bottom-2 right-3 text-[12px] text-[--text-muted]/70 z-10">
+        <p className="absolute bottom-2 right-3 text-[12px] text-text-muted/70 z-10">
           {formattedDate}
         </p>
       </article>

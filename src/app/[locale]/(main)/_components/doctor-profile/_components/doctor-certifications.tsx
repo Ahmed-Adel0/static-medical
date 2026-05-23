@@ -17,8 +17,7 @@ export default function DoctorCertifications({
   return (
     <div className="space-y-3">
       <h3
-        // ← fixed
-        className="text-sm font-semibold uppercase tracking-widest text-[--brand-action]"
+        className="text-sm font-semibold uppercase tracking-widest text-brand-action"
       >
         {title}
       </h3>
@@ -28,8 +27,7 @@ export default function DoctorCertifications({
           <button
             key={index}
             onClick={() => setActiveIndex(activeIndex === index ? null : index)}
-            // ← fixed
-            className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-xl overflow-hidden border border-[--border] hover:border-[--brand-action] transition-all duration-200 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-ring/50 shadow-sm bg-[--surface-raised]"
+            className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-xl overflow-hidden border border-border hover:border-brand-action transition-all duration-200 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-ring/50 shadow-sm bg-surface-raised"
             aria-label={`Certification ${index + 1}`}
           >
             <Image
@@ -50,7 +48,7 @@ export default function DoctorCertifications({
           onClick={() => setActiveIndex(null)}
         >
           <div
-            className="relative w-full max-w-lg aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl bg-[--surface-raised]"
+            className="relative w-full max-w-lg aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl bg-surface-raised"
             onClick={(e) => e.stopPropagation()}
           >
             <Image

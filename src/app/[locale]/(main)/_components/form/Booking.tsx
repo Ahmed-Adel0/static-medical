@@ -43,8 +43,8 @@ function Booking() {
     }
 
     return (
-        <Section id='booking' className="relative overflow-hidden">
-            <div className="relative z-10 max-w-4xl mx-auto flex items-start flex-col w-full">
+        <div id='booking' className="relative overflow-hidden w-full">
+            <div className="relative z-10 mx-auto flex items-start flex-col w-full">
 
                 {/* Section Header */}
                 <SectionHeader
@@ -268,7 +268,7 @@ function Booking() {
                             <Button
                                 type="submit"
                                 disabled={form.formState.isSubmitting}
-                                className="w-full h-13 text-base font-bold rounded-2xl bg-gradient-to-r from-accent to-secondary text-accent-foreground hover:opacity-90 shadow-lg shadow-accent/25 transition-all duration-300 hover:scale-[1.01] animate-cta-pulse"
+                                className="w-full h-13 text-base font-bold rounded-2xl bg-primary text-primary-foreground hover:opacity-90 shadow-lg shadow-primary/25 transition-all duration-300 hover:scale-[1.01] animate-cta-pulse"
                             >
                                 {form.formState.isSubmitting ? (
                                     <span className="flex items-center gap-2">
@@ -283,7 +283,7 @@ function Booking() {
                     </Form>
                 </div>
             </div>
-        </Section>
+        </div>
     )
 }
 

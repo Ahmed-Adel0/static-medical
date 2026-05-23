@@ -33,8 +33,7 @@ export default function HeroCTA({ primary, secondary }: Props) {
             variants={ctaVariants}
             initial="hidden"
             animate="visible"
-            className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto items-center lg:items-start mt-14 sm:mt-0"
-            style={{ perspective: 1000 }}
+            className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto items-center lg:items-start mt-14 sm:mt-0 [perspective:1000px]"
         >
             <motion.button
                 onMouseMove={(e) => {
@@ -50,7 +49,7 @@ export default function HeroCTA({ primary, secondary }: Props) {
                 style={{ rotateX, rotateY }}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="w-full sm:w-auto px-10 sm:px-16 py-3 sm:py-4 text-sm sm:text-base bg-gradient-to-r from-accent to-secondary text-foreground rounded-full font-bold shadow-lg shadow-accent/30 transition-all hover:opacity-90 animate-cta-pulse"
+                className="w-full sm:w-auto px-10 sm:px-16 py-3 sm:py-4 text-sm sm:text-base bg-white text-slate-900 rounded-full font-bold shadow-lg shadow-white/20 transition-all hover:bg-slate-100 animate-cta-pulse"
             >
                 {primary}
             </motion.button>
@@ -60,7 +59,7 @@ export default function HeroCTA({ primary, secondary }: Props) {
                     style={{ rotateX, rotateY }}
                     whileTap={{ scale: 0.95 }}
                     whileHover={{ scale: 1.05 }}
-                    className="w-full sm:w-auto px-10 sm:px-16 py-3 sm:py-4 text-sm sm:text-base bg-transparent text-white border-2 border-white rounded-full font-bold transition-all hover:bg-foreground/5 hover:border-accent"
+                    className="w-full sm:w-auto px-10 sm:px-16 py-3 sm:py-4 text-sm sm:text-base bg-transparent text-white border-2 border-white rounded-full font-bold transition-all hover:bg-white/10"
                 >
                     {secondary}
                 </motion.button>

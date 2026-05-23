@@ -3,7 +3,6 @@ import type { Metadata } from 'next';
 import React from 'react';
 import FAQHero from './_components/faq-hero';
 import FaqList from './_components/faq-list';
-import FAQContact from './_components/faq-contact';
 import { ScrollReveal } from '@/components/shared/scroll-reveal';
 import { data } from '../../../../../public/data/data';
 
@@ -57,9 +56,6 @@ export default function page() {
       <FAQHero />
       <ScrollReveal>
         <FaqList />
-      </ScrollReveal>
-      <ScrollReveal delay={0.1}>
-        <FAQContact />
       </ScrollReveal>
     </main>
   );

@@ -68,14 +68,12 @@ export default function Home() {
         <Testimonials />
       </ScrollReveal>
 
-      <div className='grid lg:grid-cols-2 grid-cols-1 px-4 max-w-7xl'>
-        <ScrollReveal delay={0.1}>
+      <section id="faq-booking" className="py-20 md:py-24 w-full bg-background border-t border-border/30 flex justify-center">
+        <div className='grid lg:grid-cols-2 grid-cols-1 gap-12 px-4 max-w-7xl w-full items-start'>
           <HomeFAQ />
-        </ScrollReveal>
-        <ScrollReveal delay={0.1}>
           <Booking />
-        </ScrollReveal>
-      </div>
+        </div>
+      </section>
 
     </main>
   );

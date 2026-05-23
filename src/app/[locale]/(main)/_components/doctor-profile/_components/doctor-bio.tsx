@@ -25,8 +25,7 @@ export default function DoctorBio({
           {name}
         </h2>
         <p
-          // ← fixed
-          className="mt-4 text-base sm:text-lg font-medium text-[--brand-action]"
+          className="mt-4 text-base sm:text-lg font-medium text-brand-action"
         >
           {specialty}
         </p>
@@ -34,8 +33,7 @@ export default function DoctorBio({
 
       {/* Bio — comes from i18n */}
       <p
-        // ← fixed
-        className="text-[--text-muted] leading-relaxed text-sm sm:text-base max-w-lg"
+        className="text-text-muted leading-relaxed text-sm sm:text-base max-w-lg"
       >
         {bio}
       </p>
@@ -43,12 +41,10 @@ export default function DoctorBio({
       {/* Professional tags — labels from i18n, values from constant */}
       <div className="flex flex-wrap gap-3 pt-1">
         <div
-          // ← fixed
-          className="flex items-center gap-2 bg-[--surface-raised]/60 backdrop-blur-sm border border-[--border] rounded-full px-4 py-1.5 text-sm text-foreground/90 shadow-sm"
+          className="flex items-center gap-2 bg-surface-raised/60 backdrop-blur-sm border border-border rounded-full px-4 py-1.5 text-sm text-foreground/90 shadow-sm"
         >
           <svg
-            // ← fixed
-            className="w-4 h-4 text-[--brand-action]"
+            className="w-4 h-4 text-brand-action"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
@@ -59,12 +55,10 @@ export default function DoctorBio({
         </div>
 
         <div
-          // ← fixed
-          className="flex items-center gap-2 bg-[--surface-raised]/60 backdrop-blur-sm border border-[--border] rounded-full px-4 py-1.5 text-sm text-foreground/90 shadow-sm"
+          className="flex items-center gap-2 bg-surface-raised/60 backdrop-blur-sm border border-border rounded-full px-4 py-1.5 text-sm text-foreground/90 shadow-sm"
         >
           <svg
-            // ← fixed
-            className="w-4 h-4 text-[--brand-action]"
+            className="w-4 h-4 text-brand-action"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"

@@ -38,13 +38,7 @@ export function DoctorCard({ doctor, readMoreLabel }: DoctorCardComponentProps) 
     <div
       ref={rootRef}
       onMouseMove={handleMouseMove}
-      className="group relative rounded-3xl p-6 lg:p-8 flex flex-col items-center text-center transition-all duration-400 overflow-hidden cursor-pointer shadow-sm hover:shadow-lg hover:-translate-y-1"
-      style={{
-        background: 'color-mix(in srgb, var(--color-surface-raised) 70%, transparent)',
-        border: '1px solid var(--color-border)',
-        backdropFilter: 'blur(8px)',
-        WebkitBackdropFilter: 'blur(8px)',
-      }}
+      className="group relative rounded-3xl p-6 lg:p-8 flex flex-col items-center text-center transition-all duration-400 overflow-hidden cursor-pointer shadow-sm hover:shadow-lg hover:-translate-y-1 bg-surface-raised/70 border border-border backdrop-blur-md"
     >
       {/* Spotlight */}
       <div
@@ -54,25 +48,22 @@ export function DoctorCard({ doctor, readMoreLabel }: DoctorCardComponentProps) 
 
       {/* Top gradient line on hover to match ServiceCard */}
       <div
-        className="absolute top-0 start-0 end-0 h-1 bg-gradient-to-r from-[--brand-action] to-[--interactive-primary] opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+        className="absolute top-0 start-0 end-0 h-1 bg-gradient-to-r from-brand-action to-interactive-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300"
       />
 
       <div
-        className="relative w-32 h-32 lg:w-40 lg:h-40 rounded-full overflow-hidden mb-6 border-4 transition-all duration-400 group-hover:scale-105 group-hover:shadow-md"
-        style={{
-          borderColor: 'color-mix(in srgb, var(--color-brand-action) 20%, transparent)',
-        }}
+        className="relative w-32 h-32 lg:w-40 lg:h-40 rounded-full overflow-hidden mb-6 border-4 border-brand-action/20 transition-all duration-400 group-hover:scale-105 group-hover:shadow-md"
       >
         <Image src={doctor.image} alt={doctor.name} fill sizes="(max-width: 768px) 128px, 160px" className="object-cover" />
       </div>
       
-      <h3 className="text-xl lg:text-2xl font-bold text-foreground mb-2 group-hover:text-[--brand-action] transition-colors relative z-10">{doctor.name}</h3>
-      <p className="text-[--text-muted] text-sm lg:text-base font-medium mb-8 relative z-10">{doctor.specialty}</p>
+      <h3 className="text-xl lg:text-2xl font-bold text-foreground mb-2 group-hover:text-brand-action transition-colors relative z-10">{doctor.name}</h3>
+      <p className="text-text-muted text-sm lg:text-base font-medium mb-8 relative z-10">{doctor.specialty}</p>
       
       <Button 
         asChild 
         variant="outline" 
-        className="mt-auto w-full rounded-xl border-[--border] bg-transparent hover:bg-[--brand-action]/10 text-foreground hover:text-[--brand-action] transition-all h-12 relative z-10"
+        className="mt-auto w-full rounded-xl border-border bg-transparent hover:bg-brand-action/10 text-foreground hover:text-brand-action transition-all h-12 relative z-10"
       >
         <Link href={`/doctors/${doctor.id}`}>{readMoreLabel}</Link>
       </Button>
@@ -83,11 +74,7 @@ export function DoctorCard({ doctor, readMoreLabel }: DoctorCardComponentProps) 
 export function DoctorCardSkeleton() {
   return (
     <div
-      className="relative rounded-3xl p-6 lg:p-8 flex flex-col items-center text-center overflow-hidden"
-      style={{
-        background: 'color-mix(in srgb, var(--color-surface-raised) 50%, transparent)',
-        border: '1px solid var(--color-border)',
-      }}
+      className="relative rounded-3xl p-6 lg:p-8 flex flex-col items-center text-center overflow-hidden bg-surface-raised/50 border border-border"
     >
       <Skeleton className="w-32 h-32 lg:w-40 lg:h-40 rounded-full mb-6 bg-foreground/10" />
       <Skeleton className="h-6 lg:h-8 w-3/4 mb-2 bg-foreground/10" />
